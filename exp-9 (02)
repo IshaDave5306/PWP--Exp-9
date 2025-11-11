@@ -1,0 +1,6 @@
+dat = pd.read_csv("data.csv")
+print(dat.info())
+# shows first and last five rows
+print(dat.head())
+print(dat.tail())
+print(dat.describe())
